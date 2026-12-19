@@ -12,6 +12,7 @@ pipeline {
     environment {
         ANSIBLE_PLAYBOOK = '/var/lib/jenkins/.local/bin/ansible-playbook'
         APP_NAME = 'student-app'
+        PATH = "/var/lib/jenkins/.local/bin:/usr/local/bin:/usr/bin:/bin"
     }
 
     stages {
